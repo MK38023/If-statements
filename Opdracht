@@ -1,0 +1,27 @@
+if (huidigeDag == "Maandag") {
+  console.log("Ik moet naar school");
+}
+
+if (huidigeDag == "Dinsdag") {
+  console.log("Ik moet naar school");
+}
+
+if (huidigeDag == "Woensdag") {
+  console.log("Ik moet naar school");
+}
+
+if (huidigeDag == "Donderdag") {
+  console.log("Ik moet naar school");
+}
+
+if (huidigeDag == "Vrijdag") {
+  console.log("Ik moet naar school");
+}
+
+if (huidigeDag == "Zaterdag) {
+  console.log("Ik moet naar school");
+}
+
+if (huidigeDag == "Zondag") {
+  console.log("Ik moet naar school");
+}
